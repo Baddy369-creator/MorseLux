@@ -456,3 +456,15 @@ td.btns{display:table-cell}td.btns .btn+.btn{margin-left:8px}
 .btn .ico-copy+*{margin-left:0}
 /* app box: show the lower part of the screenshot, where the dot/dash keyboard is (13 Nov 2026) */
 .cta img.cta-shot{height:240px;object-fit:cover;object-position:bottom;margin:0;align-self:center}
+/* tables of the new pages (30 Nov 2026): one card per row on phones instead of scrolling sideways */
+@media (max-width:640px){
+.tablewrap:has(table.stack){overflow:visible}
+table.stack thead{display:none}
+table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+table.stack tr{background:var(--card,#0f2433);border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin:0 0 10px}
+table.stack td{border:0;padding:6px 0}
+table.stack td::before{content:attr(data-label);display:block;color:var(--muted);font-weight:600;font-size:13px;margin-bottom:1px}
+table.stack td:first-child{display:block;font-weight:700;font-size:17px;padding-bottom:6px;border-bottom:1px solid var(--line);margin-bottom:4px}
+table.stack td:first-child::before{content:none}
+}
+@media (max-width:640px){table.stack.weeks td:first-child::before{content:attr(data-label) "\00a0";display:inline;color:inherit;font-size:inherit;font-weight:inherit}}
