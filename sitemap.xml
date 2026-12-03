@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <url><loc>https://morselux.com/</loc><lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://morselux.com/"/>
 <xhtml:link rel="alternate" hreflang="de" href="https://morselux.com/de/"/>
@@ -9,7 +9,7 @@
 <xhtml:link rel="alternate" hreflang="it" href="https://morselux.com/it/"/>
 <xhtml:link rel="alternate" hreflang="tr" href="https://morselux.com/tr/"/>
 <xhtml:link rel="alternate" hreflang="id" href="https://morselux.com/id/"/>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://morselux.com/"/></url>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://morselux.com/"/><image:image><image:loc>https://morselux.com/assets/morselux-app-icon.png</image:loc></image:image></url>
 <url><loc>https://morselux.com/de/</loc><lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://morselux.com/"/>
 <xhtml:link rel="alternate" hreflang="de" href="https://morselux.com/de/"/>
@@ -19,7 +19,7 @@
 <xhtml:link rel="alternate" hreflang="it" href="https://morselux.com/it/"/>
 <xhtml:link rel="alternate" hreflang="tr" href="https://morselux.com/tr/"/>
 <xhtml:link rel="alternate" hreflang="id" href="https://morselux.com/id/"/>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://morselux.com/"/></url>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://morselux.com/"/><image:image><image:loc>https://morselux.com/assets/morselux-app-icon.png</image:loc></image:image></url>
 <url><loc>https://morselux.com/es/</loc><lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://morselux.com/"/>
 <xhtml:link rel="alternate" hreflang="de" href="https://morselux.com/de/"/>
@@ -29,7 +29,7 @@
 <xhtml:link rel="alternate" hreflang="it" href="https://morselux.com/it/"/>
 <xhtml:link rel="alternate" hreflang="tr" href="https://morselux.com/tr/"/>
 <xhtml:link rel="alternate" hreflang="id" href="https://morselux.com/id/"/>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://morselux.com/"/></url>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://morselux.com/"/><image:image><image:loc>https://morselux.com/assets/morselux-app-icon.png</image:loc></image:image></url>
 <url><loc>https://morselux.com/pt/</loc><lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://morselux.com/"/>
 <xhtml:link rel="alternate" hreflang="de" href="https://morselux.com/de/"/>
@@ -39,7 +39,7 @@
 <xhtml:link rel="alternate" hreflang="it" href="https://morselux.com/it/"/>
 <xhtml:link rel="alternate" hreflang="tr" href="https://morselux.com/tr/"/>
 <xhtml:link rel="alternate" hreflang="id" href="https://morselux.com/id/"/>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://morselux.com/"/></url>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://morselux.com/"/><image:image><image:loc>https://morselux.com/assets/morselux-app-icon.png</image:loc></image:image></url>
 <url><loc>https://morselux.com/fr/</loc><lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://morselux.com/"/>
 <xhtml:link rel="alternate" hreflang="de" href="https://morselux.com/de/"/>
@@ -49,7 +49,7 @@
 <xhtml:link rel="alternate" hreflang="it" href="https://morselux.com/it/"/>
 <xhtml:link rel="alternate" hreflang="tr" href="https://morselux.com/tr/"/>
 <xhtml:link rel="alternate" hreflang="id" href="https://morselux.com/id/"/>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://morselux.com/"/></url>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://morselux.com/"/><image:image><image:loc>https://morselux.com/assets/morselux-app-icon.png</image:loc></image:image></url>
 <url><loc>https://morselux.com/it/</loc><lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://morselux.com/"/>
 <xhtml:link rel="alternate" hreflang="de" href="https://morselux.com/de/"/>
@@ -59,7 +59,7 @@
 <xhtml:link rel="alternate" hreflang="it" href="https://morselux.com/it/"/>
 <xhtml:link rel="alternate" hreflang="tr" href="https://morselux.com/tr/"/>
 <xhtml:link rel="alternate" hreflang="id" href="https://morselux.com/id/"/>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://morselux.com/"/></url>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://morselux.com/"/><image:image><image:loc>https://morselux.com/assets/morselux-app-icon.png</image:loc></image:image></url>
 <url><loc>https://morselux.com/tr/</loc><lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://morselux.com/"/>
 <xhtml:link rel="alternate" hreflang="de" href="https://morselux.com/de/"/>
@@ -69,7 +69,7 @@
 <xhtml:link rel="alternate" hreflang="it" href="https://morselux.com/it/"/>
 <xhtml:link rel="alternate" hreflang="tr" href="https://morselux.com/tr/"/>
 <xhtml:link rel="alternate" hreflang="id" href="https://morselux.com/id/"/>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://morselux.com/"/></url>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://morselux.com/"/><image:image><image:loc>https://morselux.com/assets/morselux-app-icon.png</image:loc></image:image></url>
 <url><loc>https://morselux.com/id/</loc><lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://morselux.com/"/>
 <xhtml:link rel="alternate" hreflang="de" href="https://morselux.com/de/"/>
@@ -79,7 +79,7 @@
 <xhtml:link rel="alternate" hreflang="it" href="https://morselux.com/it/"/>
 <xhtml:link rel="alternate" hreflang="tr" href="https://morselux.com/tr/"/>
 <xhtml:link rel="alternate" hreflang="id" href="https://morselux.com/id/"/>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://morselux.com/"/></url>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://morselux.com/"/><image:image><image:loc>https://morselux.com/assets/morselux-app-icon.png</image:loc></image:image></url>
 <url><loc>https://morselux.com/morse-code-alphabet/</loc><lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://morselux.com/morse-code-alphabet/"/>
 <xhtml:link rel="alternate" hreflang="de" href="https://morselux.com/de/morsealphabet/"/>
@@ -1049,7 +1049,7 @@
 <xhtml:link rel="alternate" hreflang="it" href="https://morselux.com/it/app/"/>
 <xhtml:link rel="alternate" hreflang="tr" href="https://morselux.com/tr/uygulama/"/>
 <xhtml:link rel="alternate" hreflang="id" href="https://morselux.com/id/aplikasi/"/>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://morselux.com/app/"/></url>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://morselux.com/app/"/><image:image><image:loc>https://morselux.com/assets/morselux-app-icon.png</image:loc></image:image></url>
 <url><loc>https://morselux.com/de/app/</loc><lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://morselux.com/app/"/>
 <xhtml:link rel="alternate" hreflang="de" href="https://morselux.com/de/app/"/>
@@ -1059,7 +1059,7 @@
 <xhtml:link rel="alternate" hreflang="it" href="https://morselux.com/it/app/"/>
 <xhtml:link rel="alternate" hreflang="tr" href="https://morselux.com/tr/uygulama/"/>
 <xhtml:link rel="alternate" hreflang="id" href="https://morselux.com/id/aplikasi/"/>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://morselux.com/app/"/></url>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://morselux.com/app/"/><image:image><image:loc>https://morselux.com/assets/morselux-app-icon.png</image:loc></image:image></url>
 <url><loc>https://morselux.com/es/app/</loc><lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://morselux.com/app/"/>
 <xhtml:link rel="alternate" hreflang="de" href="https://morselux.com/de/app/"/>
@@ -1069,7 +1069,7 @@
 <xhtml:link rel="alternate" hreflang="it" href="https://morselux.com/it/app/"/>
 <xhtml:link rel="alternate" hreflang="tr" href="https://morselux.com/tr/uygulama/"/>
 <xhtml:link rel="alternate" hreflang="id" href="https://morselux.com/id/aplikasi/"/>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://morselux.com/app/"/></url>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://morselux.com/app/"/><image:image><image:loc>https://morselux.com/assets/morselux-app-icon.png</image:loc></image:image></url>
 <url><loc>https://morselux.com/pt/app/</loc><lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://morselux.com/app/"/>
 <xhtml:link rel="alternate" hreflang="de" href="https://morselux.com/de/app/"/>
@@ -1079,7 +1079,7 @@
 <xhtml:link rel="alternate" hreflang="it" href="https://morselux.com/it/app/"/>
 <xhtml:link rel="alternate" hreflang="tr" href="https://morselux.com/tr/uygulama/"/>
 <xhtml:link rel="alternate" hreflang="id" href="https://morselux.com/id/aplikasi/"/>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://morselux.com/app/"/></url>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://morselux.com/app/"/><image:image><image:loc>https://morselux.com/assets/morselux-app-icon.png</image:loc></image:image></url>
 <url><loc>https://morselux.com/fr/app/</loc><lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://morselux.com/app/"/>
 <xhtml:link rel="alternate" hreflang="de" href="https://morselux.com/de/app/"/>
@@ -1089,7 +1089,7 @@
 <xhtml:link rel="alternate" hreflang="it" href="https://morselux.com/it/app/"/>
 <xhtml:link rel="alternate" hreflang="tr" href="https://morselux.com/tr/uygulama/"/>
 <xhtml:link rel="alternate" hreflang="id" href="https://morselux.com/id/aplikasi/"/>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://morselux.com/app/"/></url>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://morselux.com/app/"/><image:image><image:loc>https://morselux.com/assets/morselux-app-icon.png</image:loc></image:image></url>
 <url><loc>https://morselux.com/it/app/</loc><lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://morselux.com/app/"/>
 <xhtml:link rel="alternate" hreflang="de" href="https://morselux.com/de/app/"/>
@@ -1099,7 +1099,7 @@
 <xhtml:link rel="alternate" hreflang="it" href="https://morselux.com/it/app/"/>
 <xhtml:link rel="alternate" hreflang="tr" href="https://morselux.com/tr/uygulama/"/>
 <xhtml:link rel="alternate" hreflang="id" href="https://morselux.com/id/aplikasi/"/>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://morselux.com/app/"/></url>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://morselux.com/app/"/><image:image><image:loc>https://morselux.com/assets/morselux-app-icon.png</image:loc></image:image></url>
 <url><loc>https://morselux.com/tr/uygulama/</loc><lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://morselux.com/app/"/>
 <xhtml:link rel="alternate" hreflang="de" href="https://morselux.com/de/app/"/>
@@ -1109,7 +1109,7 @@
 <xhtml:link rel="alternate" hreflang="it" href="https://morselux.com/it/app/"/>
 <xhtml:link rel="alternate" hreflang="tr" href="https://morselux.com/tr/uygulama/"/>
 <xhtml:link rel="alternate" hreflang="id" href="https://morselux.com/id/aplikasi/"/>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://morselux.com/app/"/></url>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://morselux.com/app/"/><image:image><image:loc>https://morselux.com/assets/morselux-app-icon.png</image:loc></image:image></url>
 <url><loc>https://morselux.com/id/aplikasi/</loc><lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://morselux.com/app/"/>
 <xhtml:link rel="alternate" hreflang="de" href="https://morselux.com/de/app/"/>
@@ -1119,7 +1119,7 @@
 <xhtml:link rel="alternate" hreflang="it" href="https://morselux.com/it/app/"/>
 <xhtml:link rel="alternate" hreflang="tr" href="https://morselux.com/tr/uygulama/"/>
 <xhtml:link rel="alternate" hreflang="id" href="https://morselux.com/id/aplikasi/"/>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://morselux.com/app/"/></url>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://morselux.com/app/"/><image:image><image:loc>https://morselux.com/assets/morselux-app-icon.png</image:loc></image:image></url>
 <url><loc>https://morselux.com/duolingo-for-morse-code/</loc><lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://morselux.com/duolingo-for-morse-code/"/>
 <xhtml:link rel="alternate" hreflang="de" href="https://morselux.com/de/duolingo-fuer-morsecode/"/>
